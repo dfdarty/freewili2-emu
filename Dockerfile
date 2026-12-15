@@ -18,7 +18,7 @@ ARG EMSDK_VERSION=4.0.15
 FROM emscripten/emsdk:${EMSDK_VERSION} AS build
 ARG SDL_TAG=release-2.32.8
 ARG WILIBSP_REPO=https://github.com/freewili/wilibsp.git
-ARG WILIBSP_REF=be4bdd63d31a80f95410e583710cf4e43a7be7fa
+ARG WILIBSP_REF=98099b57ff7665f3a10caaff1c6c2c60b96f67ba
 ARG EXTRA_APPS=""
 
 # SDL2 source for Emscripten's SDL2 port (same version the port expects).
